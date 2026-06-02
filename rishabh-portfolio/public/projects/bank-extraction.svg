@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="AI-Powered Bank Statement Extraction">
+  <defs>
+    <radialGradient id="bk-bg" cx="80%" cy="0%" r="120%">
+      <stop offset="0%" stop-color="#064e3b" stop-opacity="0.6"/>
+      <stop offset="55%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <pattern id="bk-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bk-bg)"/>
+  <rect width="1600" height="900" fill="url(#bk-grid)"/>
+  <g opacity="0.9" transform="translate(960,140)">
+    <rect width="500" height="640" rx="14" fill="#0f0f0f" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="32" y="36" width="240" height="14" rx="3" fill="#10b981" fill-opacity="0.7"/>
+    <rect x="32" y="64" width="140" height="10" rx="3" fill="#ffffff" fill-opacity="0.25"/>
+    <line x1="32" y1="110" x2="468" y2="110" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g fill="#ffffff" fill-opacity="0.55">
+      <rect x="32" y="130" width="180" height="10" rx="3"/>
+      <rect x="320" y="130" width="148" height="10" rx="3"/>
+      <rect x="32" y="160" width="210" height="10" rx="3"/>
+      <rect x="320" y="160" width="148" height="10" rx="3"/>
+      <rect x="32" y="190" width="160" height="10" rx="3"/>
+      <rect x="320" y="190" width="148" height="10" rx="3"/>
+      <rect x="32" y="220" width="195" height="10" rx="3"/>
+      <rect x="320" y="220" width="148" height="10" rx="3"/>
+      <rect x="32" y="250" width="170" height="10" rx="3"/>
+      <rect x="320" y="250" width="148" height="10" rx="3"/>
+    </g>
+    <line x1="32" y1="295" x2="468" y2="295" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g fill="#ffffff" fill-opacity="0.4">
+      <rect x="32" y="320" width="160" height="9" rx="3"/>
+      <rect x="32" y="345" width="200" height="9" rx="3"/>
+      <rect x="32" y="370" width="140" height="9" rx="3"/>
+      <rect x="32" y="395" width="180" height="9" rx="3"/>
+      <rect x="32" y="420" width="160" height="9" rx="3"/>
+    </g>
+    <g transform="translate(32,470)" font-family="JetBrains Mono, monospace" font-size="13" fill="#10b981">
+      <text y="0">{ "account": "XXXX1234",</text>
+      <text y="22">  "balance": 84210.55,</text>
+      <text y="44">  "transactions": [ ... ] }</text>
+    </g>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" fill="#fafafa">
+    <text x="120" y="240" font-size="34" font-weight="500" opacity="0.6">Document Intelligence · Vision-Language</text>
+    <text x="120" y="360" font-size="78" font-weight="700" letter-spacing="-2">Bank Statement</text>
+    <text x="120" y="440" font-size="78" font-weight="700" letter-spacing="-2">Extraction</text>
+    <text x="120" y="510" font-size="28" fill="#a1a1aa">Qwen-VL · PaddleOCR · 95% accuracy</text>
+  </g>
+</svg>

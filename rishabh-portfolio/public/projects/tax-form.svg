@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="US Tax Form Extraction Platform">
+  <defs>
+    <radialGradient id="tx-bg" cx="0%" cy="100%" r="120%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <pattern id="tx-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#tx-bg)"/>
+  <rect width="1600" height="900" fill="url(#tx-grid)"/>
+  <g transform="translate(960,120)" opacity="0.95">
+    <rect width="520" height="680" rx="14" fill="#0f0f0f" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2"/>
+    <g font-family="Inter, system-ui, sans-serif" fill="#fafafa">
+      <text x="32" y="60" font-size="22" font-weight="600">Form W-2</text>
+      <text x="32" y="86" font-size="12" fill="#a1a1aa">Wage and Tax Statement</text>
+    </g>
+    <g fill="#ffffff" fill-opacity="0.08">
+      <rect x="32" y="120" width="220" height="60" rx="6"/>
+      <rect x="268" y="120" width="220" height="60" rx="6"/>
+      <rect x="32" y="196" width="456" height="48" rx="6"/>
+      <rect x="32" y="260" width="220" height="48" rx="6"/>
+      <rect x="268" y="260" width="220" height="48" rx="6"/>
+      <rect x="32" y="324" width="220" height="48" rx="6"/>
+      <rect x="268" y="324" width="220" height="48" rx="6"/>
+      <rect x="32" y="388" width="220" height="48" rx="6"/>
+      <rect x="268" y="388" width="220" height="48" rx="6"/>
+    </g>
+    <g font-family="JetBrains Mono, monospace" font-size="12" fill="#8b5cf6">
+      <text x="44" y="148">Box 1 · Wages</text>
+      <text x="44" y="168" fill="#fafafa">$87,420.00 ✓</text>
+      <text x="280" y="148">Box 2 · Fed Tax</text>
+      <text x="280" y="168" fill="#fafafa">$14,260.00 ✓</text>
+      <text x="44" y="288">Box 3 · SS Wages</text>
+      <text x="44" y="308" fill="#fafafa">$87,420.00 ✓</text>
+      <text x="280" y="288">Box 4 · SS Tax</text>
+      <text x="280" y="308" fill="#fafafa">$5,420.04 ✓</text>
+    </g>
+    <g transform="translate(32,500)">
+      <rect width="456" height="120" rx="10" fill="#8b5cf6" fill-opacity="0.1" stroke="#8b5cf6" stroke-opacity="0.35"/>
+      <text x="20" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a1a1aa">Extraction confidence</text>
+      <text x="20" y="80" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="700" fill="#fafafa">99.0%</text>
+      <text x="380" y="80" font-family="JetBrains Mono, monospace" font-size="12" fill="#8b5cf6" text-anchor="end">VALIDATED</text>
+    </g>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" fill="#fafafa">
+    <text x="120" y="240" font-size="34" font-weight="500" opacity="0.6">Intelligent Document Processing</text>
+    <text x="120" y="360" font-size="78" font-weight="700" letter-spacing="-2">US Tax Form</text>
+    <text x="120" y="440" font-size="78" font-weight="700" letter-spacing="-2">Extraction</text>
+    <text x="120" y="510" font-size="28" fill="#a1a1aa">W-2 · 1098 · 1099-INT · 1099-DIV</text>
+  </g>
+</svg>

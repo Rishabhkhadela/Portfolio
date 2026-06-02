@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Legal NLP Knowledge Graph Dashboard">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-grad" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#0f141d" />
+      <stop offset="60%" stop-color="#07090d" />
+      <stop offset="100%" stop-color="#010204" />
+    </radialGradient>
+    
+    <linearGradient id="amber-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+
+    <linearGradient id="blue-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    <linearGradient id="card-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1e24" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0a0a0d" stop-opacity="0.8" />
+    </linearGradient>
+
+    <!-- Drop Shadows and Glows -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+    
+    <filter id="glow-amber" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glow-blue" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bg-grad)" />
+
+  <!-- Subtle grid lines -->
+  <g opacity="0.03" stroke="#f59e0b" stroke-width="1">
+    <path d="M 0,50 L 1600,50 M 0,100 L 1600,100 M 0,150 L 1600,150 M 0,200 L 1600,200 M 0,250 L 1600,250 M 0,300 L 1600,300 M 0,350 L 1600,350 M 0,400 L 1600,400 M 0,450 L 1600,450 M 0,500 L 1600,500 M 0,550 L 1600,550 M 0,600 L 1600,600 M 0,650 L 1600,650 M 0,700 L 1600,700 M 0,750 L 1600,750 M 0,800 L 1600,800 M 0,850 L 1600,850" />
+    <path d="M 50,0 L 50,900 M 100,0 L 100,900 M 150,0 L 150,900 M 200,0 L 200,900 M 250,0 L 250,900 M 300,0 L 300,900 M 350,0 L 350,900 M 400,0 L 400,900 M 450,0 L 450,900 M 500,0 L 500,900 M 550,0 L 550,900 M 600,0 L 600,900 M 650,0 L 650,900 M 700,0 L 700,900 M 750,0 L 750,900 M 800,0 L 800,900 M 850,0 L 850,900 M 900,0 L 900,900 M 950,0 L 950,900 M 1000,0 L 1000,900 M 1050,0 L 1050,900 M 1100,0 L 1100,900 M 1150,0 L 1150,900 M 1200,0 L 1200,900 M 1250,0 L 1250,900 M 1300,0 L 1300,900 M 1350,0 L 1350,900 M 1400,0 L 1400,900 M 1450,0 L 1450,900 M 1500,0 L 1500,900 M 1550,0 L 1550,900" />
+  </g>
+
+  <!-- ==================== HEADER BAR ==================== -->
+  <g id="header-bar">
+    <rect x="80" y="32" width="40" height="40" rx="10" fill="url(#amber-grad)" />
+    <!-- Scales of justice icon inside logo -->
+    <path d="M 90,44 L 110,44 M 100,44 L 100,58 M 94,58 L 106,58 M 90,52 Q 95,52 95,48 M 110,52 Q 105,52 105,48" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+    
+    <text x="135" y="49" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#fafafa" letter-spacing="1">LEGAL INTELLIGENCE ENGINE</text>
+    <text x="135" y="65" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600" fill="#f59e0b" letter-spacing="2">INLEGALBERT CLASSIFICATION &amp; KNOWLEDGE ANALYSIS</text>
+
+    <!-- Nav info / stats -->
+    <g font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748b" text-anchor="end">
+      <text x="1520" y="56"><tspan fill="#f59e0b">● GRAPH SIZE: 50,290 NODES</tspan> | DB: NEO4J</text>
+    </g>
+    
+    <line x1="80" y1="92" x2="1520" y2="92" stroke="#334155" stroke-opacity="0.4" stroke-width="1" />
+  </g>
+
+  <!-- ==================== LEFT PANEL (NLP Document Classification View) ==================== -->
+  <g id="left-panel" transform="translate(80, 150)" filter="url(#shadow)">
+    <rect width="660" height="540" rx="24" fill="url(#card-grad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Title -->
+    <g transform="translate(32, 28)">
+      <circle cx="6" cy="6" r="5" fill="#f59e0b" />
+      <text x="22" y="10" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#f59e0b" letter-spacing="1">NLP CASE CLASSIFIER // INLEGALBERT</text>
+    </g>
+
+    <!-- The NLP Classifier viewport -->
+    <g transform="translate(32, 60)">
+      <!-- Frame Border -->
+      <rect width="596" height="390" rx="16" fill="#020408" stroke="#1e293b" stroke-width="1.5" />
+      
+      <!-- Highlighted court document text -->
+      <g transform="translate(24, 24)">
+        <rect width="548" height="130" rx="10" fill="#090d16" stroke="#1e293b" stroke-width="1" />
+        <text x="18" y="26" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" fill="#64748b">TARGET CLASSIFICATION TRANSCRIPT EXTRACT:</text>
+        <text x="18" y="52" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#94a3b8" height="80">
+          <tspan x="18" dy="0">"Having considered the arguments concerning <tspan fill="#3b82f6" font-weight="700">Article 14</tspan> violation,</tspan>
+          <tspan x="18" dy="24">the court finds that the classification criteria does not satisfy</tspan>
+          <tspan x="18" dy="24">the rational nexus test and is hence declared <tspan fill="#ef4444" font-weight="700">unconstitutional</tspan>."</tspan>
+        </text>
+      </g>
+
+      <!-- Classification Categories Confidence -->
+      <g transform="translate(24, 180)" font-family="Inter, system-ui, sans-serif">
+        <text x="0" y="12" font-size="11" font-weight="700" fill="#64748b">CATEGORICAL CLASSIFICATION CONFIDENCE:</text>
+        
+        <!-- Category 1: Constitutional Law -->
+        <g transform="translate(0, 26)">
+          <text x="0" y="12" font-size="12" font-weight="700" fill="#fafafa">Constitutional Law</text>
+          <rect x="150" y="2" width="300" height="10" rx="5" fill="#1e293b" />
+          <rect x="150" y="2" width="264" height="10" rx="5" fill="url(#amber-grad)" filter="url(#glow-amber)" />
+          <rect x="150" y="2" width="264" height="10" rx="5" fill="#f59e0b" />
+          <text x="465" y="12" font-size="12" font-weight="800" fill="#f59e0b">88.4%</text>
+        </g>
+        
+        <!-- Category 2: Administrative Law -->
+        <g transform="translate(0, 52)">
+          <text x="0" y="12" font-size="12" font-weight="700" fill="#fafafa">Administrative</text>
+          <rect x="150" y="2" width="300" height="10" rx="5" fill="#1e293b" />
+          <rect x="150" y="2" width="76" height="10" rx="5" fill="#3b82f6" />
+          <text x="465" y="12" font-size="12" font-weight="800" fill="#3b82f6">25.3%</text>
+        </g>
+      </g>
+
+      <!-- Outcome Predictions -->
+      <g transform="translate(24, 280)">
+        <rect width="548" height="85" rx="10" fill="#042f1a" fill-opacity="0.5" stroke="#059669" stroke-width="1" />
+        <circle cx="28" cy="42" r="6" fill="#10b981" filter="url(#glow-blue)" />
+        <text x="48" y="32" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" fill="#34d399">NLP PREDICTIVE ANALYSIS OUTCOME:</text>
+        <text x="48" y="56" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800" fill="#fafafa">PREVALENT PRECEDENTS: VIOLATION AFFIRMED (78% Probability)</text>
+      </g>
+    </g>
+
+    <!-- Scan status bar -->
+    <g transform="translate(32, 470)">
+      <rect width="596" height="42" rx="8" fill="#0c0e15" stroke="#1e293b" stroke-width="1" />
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#94a3b8">MODEL INFERENCE TIME: 88ms | MODEL SPECS: InLegalBERT-base-v2</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT PANEL (Neo4j Precedents Knowledge Graph) ==================== -->
+  <g id="right-panel" transform="translate(790, 150)" filter="url(#shadow)">
+    <rect width="730" height="540" rx="24" fill="url(#card-grad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Title -->
+    <g transform="translate(36, 28)">
+      <circle cx="6" cy="6" r="5" fill="#f59e0b" />
+      <text x="22" y="10" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#f59e0b" letter-spacing="1">PRECEDENT CITATION KNOWLEDGE NETWORK // NEO4J GRAPH</text>
+    </g>
+
+    <!-- Neo4j Graph View Canvas -->
+    <g transform="translate(36, 60)">
+      <!-- Canvas Border -->
+      <rect width="658" height="452" rx="16" fill="#020408" stroke="#1e293b" stroke-width="1.5" />
+
+      <!-- Interactive Cypher Console Overlay (Top) -->
+      <g transform="translate(18, 18)">
+        <rect width="622" height="60" rx="8" fill="#090d16" stroke="#1e293b" stroke-width="1" />
+        <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#f59e0b">neo4j$ MATCH (c:Case)-[r:CITED]->(p:Precedent) WHERE c.id = "IN-2026-9"</text>
+        <text x="16" y="44" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#94a3b8">      RETURN c, r, p LIMIT 50; <tspan fill="#10b981">// EXECUTION OK: (50 nodes loaded)</tspan></text>
+      </g>
+
+      <!-- GRAPH NODE NETWORK DIAGRAM (Stylized Nodes & Edges) -->
+      <g transform="translate(0, 60)" stroke-linecap="round" stroke-linejoin="round">
+        
+        <!-- Graph Edges / Link paths -->
+        <g stroke="#475569" stroke-width="2.5" opacity="0.6">
+          <line x1="329" y1="200" x2="200" y2="150" />
+          <line x1="329" y1="200" x2="220" y2="280" />
+          <line x1="329" y1="200" x2="480" y2="160" />
+          <line x1="329" y1="200" x2="460" y2="270" />
+          <line x1="200" y1="150" x2="110" y2="190" />
+          <line x1="220" y1="280" x2="140" y2="290" />
+          
+          <!-- Highlighted glowing links paths -->
+          <path d="M 329,200 L 200,150 M 329,200 L 460,270" stroke="#f59e0b" stroke-width="4.5" filter="url(#glow-amber)" />
+          <path d="M 329,200 L 200,150 M 329,200 L 460,270" stroke="#f59e0b" stroke-width="2.5" />
+        </g>
+
+        <!-- Node 1: Target Case (Center, Orange-amber) -->
+        <g transform="translate(329, 200)" filter="url(#shadow)">
+          <circle cx="0" cy="0" r="36" fill="#78350f" stroke="#f59e0b" stroke-width="3" filter="url(#glow-amber)" />
+          <circle cx="0" cy="0" r="36" fill="#78350f" stroke="#f59e0b" stroke-width="3" />
+          <text x="0" y="4" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="900" fill="#ffffff" text-anchor="middle">CASE</text>
+          <text x="0" y="16" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="700" fill="#fef3c7" text-anchor="middle">#IN-2026-9</text>
+        </g>
+
+        <!-- Node 2: Cited Precedent 1 (Top Left, Blue) -->
+        <g transform="translate(200, 150)">
+          <circle cx="0" cy="0" r="28" fill="#1e3a8a" stroke="#3b82f6" stroke-width="2" />
+          <text x="0" y="4" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">PRECEDENT</text>
+        </g>
+
+        <!-- Node 3: Cited Precedent 2 (Bottom Left, Blue) -->
+        <g transform="translate(220, 280)">
+          <circle cx="0" cy="0" r="28" fill="#1e3a8a" stroke="#3b82f6" stroke-width="2" />
+          <text x="0" y="4" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">PRECEDENT</text>
+        </g>
+
+        <!-- Node 4: Statute Violation (Top Right, Purple) -->
+        <g transform="translate(480, 160)">
+          <circle cx="0" cy="0" r="26" fill="#311042" stroke="#a21caf" stroke-width="2" />
+          <text x="0" y="4" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">ARTICLE 14</text>
+        </g>
+
+        <!-- Node 5: Judge Precedent (Bottom Right, Amber) -->
+        <g transform="translate(460, 270)">
+          <circle cx="0" cy="0" r="28" fill="#78350f" stroke="#f59e0b" stroke-width="2" />
+          <text x="0" y="4" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">JUDGEMENT</text>
+        </g>
+
+        <!-- Faded secondary outer nodes -->
+        <circle cx="110" cy="190" r="16" fill="#1e293b" opacity="0.6" />
+        <circle cx="140" cy="290" r="16" fill="#1e293b" opacity="0.6" />
+      </g>
+      
+      <!-- Legends -->
+      <g transform="translate(24, 410)" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748b">
+        <!-- Center node legend -->
+        <circle cx="10" cy="10" r="5" fill="#f59e0b" />
+        <text x="22" y="14">Query Case Node</text>
+        
+        <!-- Cited precedent legend -->
+        <circle cx="180" cy="10" r="5" fill="#3b82f6" />
+        <text x="192" y="14">Cited Precedent Node</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM SYSTEM SPECS ==================== -->
+  <g id="system-specs" transform="translate(80, 725)" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">
+    <line x1="0" y1="0" x2="1440" y2="0" stroke="#334155" stroke-opacity="0.3" stroke-width="1.5" />
+    
+    <!-- Specs badges row -->
+    <g transform="translate(0, 20)">
+      <text x="0" y="16" fill="#64748b">LEGAL METRIC PIPELINE // </text>
+      
+      <!-- Tech Badge 1: InLegalBERT -->
+      <g transform="translate(210, 0)">
+        <rect x="0" y="0" width="105" height="26" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">InLegalBERT</text>
+      </g>
+      
+      <!-- Tech Badge 2: Neo4j Graph -->
+      <g transform="translate(325, 0)">
+        <rect x="0" y="0" width="95" height="26" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">Neo4j Graph</text>
+      </g>
+
+      <!-- Tech Badge 3: Cypher Query -->
+      <g transform="translate(430, 0)">
+        <rect x="0" y="0" width="100" height="26" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">Cypher Query</text>
+      </g>
+
+      <!-- Tech Badge 4: LangChain -->
+      <g transform="translate(540, 0)">
+        <rect x="0" y="0" width="85" height="26" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">LangChain</text>
+      </g>
+      
+      <!-- Performance benchmarks -->
+      <g transform="translate(680, 0)">
+        <text x="0" y="16" fill="#94a3b8">INFERENCE SPEED: <tspan fill="#f59e0b">88ms</tspan> | PRECISION SCORE: 94.6% | RELATION PATHWAY: OK</text>
+      </g>
+    </g>
+  </g>
+</svg>

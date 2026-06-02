@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="RAG Agentic Workflow Dashboard">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-grad" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="60%" stop-color="#02040a" />
+      <stop offset="100%" stop-color="#010204" />
+    </radialGradient>
+    
+    <linearGradient id="violet-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#6d28d9" />
+    </linearGradient>
+
+    <linearGradient id="blue-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    <linearGradient id="card-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#090514" stop-opacity="0.7" />
+    </linearGradient>
+
+    <!-- Drop Shadows and Glows -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+    
+    <filter id="glow-violet" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glow-blue" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bg-grad)" />
+
+  <!-- Subtle Cyber network grid overlay -->
+  <g opacity="0.03" stroke="#8b5cf6" stroke-width="1">
+    <path d="M 0,40 L 1600,40 M 0,80 L 1600,80 M 0,120 L 1600,120 M 0,160 L 1600,160 M 0,200 L 1600,200 M 0,240 L 1600,240 M 0,280 L 1600,280 M 0,320 L 1600,320 M 0,360 L 1600,360 M 0,400 L 1600,400 M 0,440 L 1600,440 M 0,480 L 1600,480 M 0,520 L 1600,520 M 0,560 L 1600,560 M 0,600 L 1600,600 M 0,640 L 1600,640 M 0,680 L 1600,680 M 0,720 L 1600,720 M 0,760 L 1600,760 M 0,800 L 1600,800 M 0,840 L 1600,840" />
+    <path d="M 40,0 L 40,900 M 80,0 L 80,900 M 120,0 L 120,900 M 160,0 L 160,900 M 200,0 L 200,900 M 240,0 L 240,900 M 280,0 L 280,900 M 320,0 L 320,900 M 360,0 L 360,900 M 400,0 L 400,900 M 440,0 L 440,900 M 480,0 L 480,900 M 520,0 L 520,900 M 560,0 L 560,900 M 600,0 L 600,900 M 640,0 L 640,900 M 680,0 L 680,900 M 720,0 L 720,900 M 760,0 L 760,900 M 800,0 L 800,900 M 840,0 L 840,900 M 900,0 L 900,900 M 940,0 L 940,900 M 980,0 L 980,900 M 1020,0 L 1020,900 M 1060,0 L 1060,900 M 1100,0 L 1100,900 M 1140,0 L 1140,900 M 1180,0 L 1180,900 M 1220,0 L 1220,900 M 1260,0 L 1260,900 M 1300,0 L 1300,900 M 1340,0 L 1340,900 M 1380,0 L 1380,900 M 1420,0 L 1420,900 M 1460,0 L 1460,900 M 1500,0 L 1500,900 M 1540,0 L 1540,900 M 1580,0 L 1580,900" />
+  </g>
+
+  <!-- ==================== HEADER BAR ==================== -->
+  <g id="header-bar">
+    <rect x="80" y="32" width="40" height="40" rx="10" fill="url(#violet-grad)" />
+    <!-- Chat bubbles icon inside logo -->
+    <path d="M 92,52 C 92,46 98,42 104,42 C 110,42 116,46 116,52 C 116,58 110,62 104,62 M 104,62 L 96,62 L 96,56" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <text x="135" y="49" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#fafafa" letter-spacing="1">AGENTIC BOT CONSOLE</text>
+    <text x="135" y="65" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600" fill="#8b5cf6" letter-spacing="2">ENTERPRISE SUPPORT CHATBOT MANAGER</text>
+
+    <!-- Nav info / stats -->
+    <g font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748b" text-anchor="end">
+      <text x="1520" y="56"><tspan fill="#8b5cf6">● AGENT STATE: IDLE</tspan> | LATENCY: 22ms</text>
+    </g>
+    
+    <line x1="80" y1="92" x2="1520" y2="92" stroke="#1e1b4b" stroke-opacity="0.5" stroke-width="1.5" />
+  </g>
+
+  <!-- ==================== LEFT PANEL (The Chat Dialog Frame) ==================== -->
+  <g id="left-panel" transform="translate(80, 150)" filter="url(#shadow)">
+    <rect width="660" height="540" rx="24" fill="url(#card-grad)" stroke="#4c1d95" stroke-opacity="0.3" stroke-width="1.5" />
+    
+    <!-- Title -->
+    <g transform="translate(32, 28)">
+      <circle cx="6" cy="6" r="5" fill="#8b5cf6" />
+      <text x="22" y="10" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#8b5cf6" letter-spacing="1">LIVE CONVERSATION INTERACTION DIALOG</text>
+    </g>
+
+    <!-- The Chat History viewport -->
+    <g transform="translate(32, 60)">
+      <!-- Frame Border -->
+      <rect width="596" height="390" rx="16" fill="#03000a" stroke="#2e1065" stroke-width="1" />
+      
+      <!-- Message 1: USER -->
+      <g transform="translate(24, 24)">
+        <!-- User bubble base -->
+        <rect x="180" y="0" width="368" height="65" rx="12" fill="#1e1b4b" stroke="#312e81" stroke-width="1" />
+        <text x="196" y="24" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" fill="#818cf8">USER REQUEST:</text>
+        <text x="196" y="44" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#e2e8f0">How do I configure rate limiting on the API gateway?</text>
+      </g>
+
+      <!-- Agent Activity Label (Calling tools) -->
+      <g transform="translate(24, 105)" font-family="Inter, system-ui, sans-serif">
+        <circle cx="16" cy="12" r="5" fill="#10b981" filter="url(#glow-blue)" />
+        <text x="28" y="16" font-size="11" font-weight="700" fill="#10b981" letter-spacing="1.5">● RUNNING STATE: CALLING DATABASE SEARCH (FAISS)</text>
+      </g>
+
+      <!-- Message 2: AGENT -->
+      <g transform="translate(24, 138)">
+        <!-- Agent bubble base -->
+        <rect x="0" y="0" width="548" height="152" rx="12" fill="#090514" stroke="#4c1d95" stroke-width="1.5" />
+        <text x="20" y="26" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" fill="#a78bfa">AGENT RESPONSE (RAG SUPPORT):</text>
+        
+        <text x="20" y="52" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#fafafa">
+          <tspan x="20" dy="0">According to Section 4.2 of the docs, you can configure rate limiting by</tspan>
+          <tspan x="20" dy="24">updating your gateway settings file. Apply the middleware configuration:</tspan>
+          <tspan x="20" dy="24" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="12">  rateLimit: { maxRequests: 100, windowMs: 15 * 60 * 1000 }</tspan>
+        </text>
+        
+        <!-- Grounding Citation Badge -->
+        <g transform="translate(20, 112)">
+          <rect width="180" height="24" rx="4" fill="#1e1b4b" stroke="#312e81" stroke-width="1" />
+          <text x="10" y="16" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" fill="#818cf8">CITES: gateway-docs.pdf [p. 18]</text>
+        </g>
+
+        <!-- Evaluation Badge -->
+        <g transform="translate(210, 112)">
+          <rect width="145" height="24" rx="4" fill="#064e3b" stroke="#059669" stroke-width="1" />
+          <text x="10" y="16" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" fill="#34d399">ACCURACY: 98% grounded</text>
+        </g>
+      </g>
+
+      <!-- Message input visualizer -->
+      <g transform="translate(24, 314)">
+        <rect width="548" height="52" rx="10" fill="#0b0f19" stroke="#1e1b4b" stroke-width="1.5" />
+        <text x="20" y="31" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#475569">Type a message or trigger an action...</text>
+        <!-- Send icon -->
+        <circle cx="515" cy="26" r="14" fill="#8b5cf6" />
+        <path d="M 508,26 L 518,26 M 514,21 L 519,26 L 514,31" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+
+    <!-- Chat status bar -->
+    <g transform="translate(32, 470)">
+      <rect width="596" height="42" rx="8" fill="#0d0822" stroke="#2e1065" stroke-width="1" />
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#a78bfa" letter-spacing="1">SESSION: SECURE-RAG-2016 // VECTOR_STORES: active (FAISS)</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT PANEL (LangGraph Stateful Flow Chart) ==================== -->
+  <g id="right-panel" transform="translate(790, 150)" filter="url(#shadow)">
+    <rect width="730" height="540" rx="24" fill="url(#card-grad)" stroke="#4c1d95" stroke-opacity="0.3" stroke-width="1.5" />
+    
+    <!-- Title -->
+    <g transform="translate(36, 28)">
+      <circle cx="6" cy="6" r="5" fill="#8b5cf6" />
+      <text x="22" y="10" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#8b5cf6" letter-spacing="1">STATEFUL AGENT ORCHESTRATION PIPELINE // LANGGRAPH</text>
+    </g>
+
+    <!-- LangGraph visualization canvas -->
+    <g transform="translate(36, 60)">
+      <!-- Border outline -->
+      <rect width="658" height="452" rx="16" fill="#03000a" stroke="#2e1065" stroke-width="1" />
+
+      <!-- Interconnecting pipeline tracks (illuminate glowing connections) -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Main flow track -->
+        <path d="M 80,226 L 190,226 M 290,226 L 390,226" stroke="#4c1d95" stroke-width="4" stroke-opacity="0.5" />
+        
+        <!-- Graph loops -->
+        <path d="M 440,176 C 440,100 240,100 240,176" stroke="#8b5cf6" stroke-width="3" stroke-dasharray="4 4" stroke-opacity="0.5" />
+        <path d="M 440,276 C 440,360 240,360 240,276" stroke="#3b82f6" stroke-width="4" filter="url(#glow-blue)" />
+        <path d="M 440,276 C 440,360 240,360 240,276" stroke="#3b82f6" stroke-width="2.5" />
+
+        <!-- Track to End -->
+        <path d="M 490,226 L 580,226" stroke="#8b5cf6" stroke-width="4" filter="url(#glow-violet)" />
+        <path d="M 490,226 L 580,226" stroke="#a78bfa" stroke-width="2" />
+      </g>
+
+      <!-- GRAPH NODES -->
+      <!-- Node 1: START -->
+      <g transform="translate(30, 206)">
+        <rect width="50" height="40" rx="8" fill="#1e1b4b" stroke="#312e81" stroke-width="1.5" />
+        <text x="25" y="24" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="900" fill="#818cf8" text-anchor="middle">START</text>
+      </g>
+
+      <!-- Node 2: ROUTER (State decision box) -->
+      <g transform="translate(190, 196)" filter="url(#shadow)">
+        <rect width="100" height="60" rx="10" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="2" />
+        <text x="50" y="30" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" fill="#fafafa" text-anchor="middle">ROUTER</text>
+        <text x="50" y="44" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="600" fill="#a78bfa" text-anchor="middle">Agent Router</text>
+      </g>
+
+      <!-- Node 3: DATABASE SEARCH (Action) -->
+      <g transform="translate(390, 196)" filter="url(#shadow)">
+        <!-- Highlighted glowing active node -->
+        <rect width="100" height="60" rx="10" fill="#1e1b4b" stroke="#3b82f6" stroke-width="2.5" filter="url(#glow-blue)" />
+        <rect width="100" height="60" rx="10" fill="#1e1b4b" stroke="#3b82f6" stroke-width="2.5" />
+        <text x="50" y="30" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" fill="#fafafa" text-anchor="middle">DB SEARCH</text>
+        <text x="50" y="44" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="600" fill="#60a5fa" text-anchor="middle">FAISS Retrieval</text>
+        <!-- glowing green active indicator -->
+        <circle cx="90" cy="10" r="4" fill="#10b981" filter="url(#glow-blue)" />
+      </g>
+
+      <!-- Node 4: CITATIONS CHECK (Evaluation) -->
+      <g transform="translate(390, 310)">
+        <rect width="100" height="60" rx="10" fill="#090514" stroke="#334155" stroke-width="1" />
+        <text x="50" y="30" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#94a3b8" text-anchor="middle">EVALUATOR</text>
+        <text x="50" y="44" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="600" fill="#64748b" text-anchor="middle">Citations Check</text>
+      </g>
+
+      <!-- Node 5: END -->
+      <g transform="translate(580, 206)">
+        <rect width="50" height="40" rx="8" fill="#1e1b4b" stroke="#312e81" stroke-width="1.5" />
+        <text x="25" y="24" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="900" fill="#818cf8" text-anchor="middle">END</text>
+      </g>
+
+      <!-- Legends -->
+      <g transform="translate(24, 410)" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748b">
+        <circle cx="10" cy="10" r="5" fill="#3b82f6" />
+        <text x="22" y="14">Active Graph State Edge</text>
+        
+        <circle cx="200" cy="10" r="5" fill="#8b5cf6" />
+        <text x="212" y="14">Conditional Decider</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM SYSTEM SPECS ==================== -->
+  <g id="system-specs" transform="translate(80, 725)" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">
+    <line x1="0" y1="0" x2="1440" y2="0" stroke="#1e1b4b" stroke-opacity="0.5" stroke-width="1.5" />
+    
+    <!-- Specs badges row -->
+    <g transform="translate(0, 20)">
+      <text x="0" y="16" fill="#64748b">STATEFUL AGENT FRAMEWORK // </text>
+      
+      <!-- Tech Badge 1: LangChain -->
+      <g transform="translate(210, 0)">
+        <rect x="0" y="0" width="85" height="26" rx="6" fill="#1e1b4b" stroke="#312e81" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">LangChain</text>
+      </g>
+      
+      <!-- Tech Badge 2: LangGraph -->
+      <g transform="translate(305, 0)">
+        <rect x="0" y="0" width="85" height="26" rx="6" fill="#1e1b4b" stroke="#312e81" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">LangGraph</text>
+      </g>
+
+      <!-- Tech Badge 3: FAISS Vector -->
+      <g transform="translate(400, 0)">
+        <rect x="0" y="0" width="95" height="26" rx="6" fill="#1e1b4b" stroke="#312e81" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">FAISS Vector</text>
+      </g>
+
+      <!-- Tech Badge 4: FastAPI -->
+      <g transform="translate(505, 0)">
+        <rect x="0" y="0" width="75" height="26" rx="6" fill="#1e1b4b" stroke="#312e81" stroke-width="1" />
+        <text x="14" y="17" fill="#e2e8f0" font-size="11">FastAPI</text>
+      </g>
+      
+      <!-- Performance benchmarks -->
+      <g transform="translate(640, 0)">
+        <text x="0" y="16" fill="#94a3b8">CHANNELS: <tspan fill="#8b5cf6">HYBRID RETRIEVAL</tspan> | NODE DECISIONS: SECURE | RETRY TIMEOUTS: 12ms</text>
+      </g>
+    </g>
+  </g>
+</svg>
